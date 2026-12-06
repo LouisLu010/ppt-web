@@ -2,7 +2,7 @@ import { memo, useEffect, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import type { Presentation, Slide as SlideData } from "../types";
 
-const ROOM_IMAGE = "/images/living-room.jpg";
+const ROOM_IMAGE = `${import.meta.env.BASE_URL}images/living-room.jpg`;
 
 function DemoContent({ slide }: { slide: SlideData }) {
   const studio = (

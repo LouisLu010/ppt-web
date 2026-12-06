@@ -59,7 +59,9 @@ export default function App() {
   function download() {
     const link = document.createElement("a");
     const file = reader.presentation.file;
-    const url = file ? URL.createObjectURL(file) : "/demo.pptx";
+    const url = file
+      ? URL.createObjectURL(file)
+      : `${import.meta.env.BASE_URL}demo.pptx`;
     link.href = url;
     link.download = reader.presentation.filename;
     link.click();
